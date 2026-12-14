@@ -128,9 +128,7 @@ O arquivo .gitignore impede que o arquivo .env seja incluído no versionamento.
 <br>
 Estudante de Sistemas de Informação, com interesse em análise de dados, automação de processos e inteligência de dados.
       <div style="height: 6px;"></div>
-      <a href="https://www.linkedin.com/in/joaoviper/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-      </a>
+      <a href="https://www.linkedin.com/in/joaoviper/"><img src="https://img.shields.io/badge/LinkedIn-0077B5style=for-the-badgelogo=linkedin&logoColor=white"></a>
       &nbsp;
       <a href="https://www.instagram.com/joao.vippe/">
         <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
